@@ -1,0 +1,1 @@
+Perfecting Cultivation is a time-based farming game where the player must: plant crops, take care of them, harvest them, sell them, and used the funds to buy new seeds and fertilizer. To win the game the player must achieve _excellent_ quality on all of their crops. This is possible without purchasing fertilizer but is easier to achieve with the product.
