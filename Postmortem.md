@@ -24,4 +24,4 @@ Yes, I believe it is. I feel I structured it in a way that someone with minimal 
 Yes, I did. There is always room to improve, but I did what I set out to do.
 
 ### Is there any outstanding technical debt?
-There are some small elements here and there. I don't love how I had to default to creating a new plant when a seed is planted. There is code here and there that isn't quite where I wish it was. But with the time I had I did my best to clear up the most egregious elements.
+There are some small elements here and there. I don't love how I had to default to creating a new plant when a seed is planted. There is code here and there that isn't quite where I wish it was. But with the time I had I did my best to clear up the most egregious elements. I feel the only element I didn't fulfill completely was only allowing the player to click on things in range, though the foundations to implement that are present. It just became less important in the end.
